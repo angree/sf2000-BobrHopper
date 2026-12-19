@@ -4,7 +4,7 @@ A hopping game for the **Data Frog SF2000** and **GB300** handhelds: a native C+
 software renderer, running at 320×240 on a 918 MHz MIPS32 CPU **with no floating-point unit**.
 **One or two players** on one screen.
 
-Current build: **v038**.
+Current build: **v039**.
 
 ![the game](docs/screenshot.png)
 
@@ -45,8 +45,9 @@ artwork and its own sounds.
 - **Our own hero and artwork:** a voxel beaver (`tools/make_beaver.py`) as the default character, the chicken
   kept as an alternative, an isometric wordmark (`tools/make_logo.py`), and **every sound effect replaced** with
   our own recordings and generated takes.
-- **Sixteen languages**, chosen in the settings: English, Polish, Spanish, Italian, German, French, Portuguese
-  (Brazilian), Dutch, Turkish, Indonesian, Swedish, Czech, Filipino, Finnish, Hungarian - and Latin, for fun. The pixel font carries every accent
+- **Seventeen languages**, chosen in the settings: English, Polish, Spanish, Italian, German, French, Portuguese
+  (Brazilian), Dutch, Turkish, Indonesian, Swedish, Czech, Filipino, Finnish, Hungarian, Swahili - and Latin, for
+  fun. The pixel font carries every accent
   they need.
 - Fixes to behaviour the original shares with its own source: a chain of fast hops could carry the hero over a
   river or a railway; a hero riding a log could be drawn *under* it. Each fix has a check script in `build/`.
@@ -90,7 +91,7 @@ out/sf2000/core_87000000_gb300_frogui     GB300 V2, FrogUI
 Package them for a card:
 
 ```sh
-sh build/package_sf2000.sh v038      # -> out/sf2000/BobrHopper-SF2000-v038/ and .zip
+sh build/package_sf2000.sh v039      # -> out/sf2000/BobrHopper-SF2000-v039/ and .zip
 ```
 
 ## Installing on the console
